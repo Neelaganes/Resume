@@ -1,0 +1,315 @@
+
+\documentclass[a4paper,10pt]{article}
+
+% ---------- PACKAGES ----------
+\usepackage[
+    top=0.42in,
+    bottom=0.42in,
+    left=0.48in,
+    right=0.48in
+]{geometry}
+
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{tabularx}
+\usepackage{xcolor}
+\usepackage{fontawesome5}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+
+% ---------- PAGE SETTINGS ----------
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\tabcolsep}{0pt}
+\setlength{\emergencystretch}{2em}
+\urlstyle{same}
+
+% ---------- SECTION FORMATTING ----------
+\titleformat{\section}
+{\large\bfseries}
+{}{0em}{}[\titlerule]
+
+\titlespacing*{\section}{0pt}{6pt}{3pt}
+
+% ---------- LIST FORMATTING ----------
+\setlist[itemize]{
+    leftmargin=15pt,
+    itemsep=0pt,
+    topsep=1pt,
+    parsep=0pt,
+    partopsep=0pt
+}
+
+% ---------- CUSTOM COMMANDS ----------
+\newcommand{\resumeItem}[1]{
+    \item {\small #1}
+}
+
+\newcommand{\resumeSubheading}[4]{
+    \begin{tabularx}{\textwidth}{@{}X r@{}}
+        \textbf{#1} & \textbf{#2} \\
+        \textit{\small #3} & \textit{\small #4}
+    \end{tabularx}
+}
+
+\newcommand{\projectHeading}[3]{
+    \begin{tabularx}{\textwidth}{@{}X r@{}}
+        \textbf{#1} & \textit{#2}
+    \end{tabularx}
+    \textit{\small #3}
+}
+
+\newcommand{\projectLinks}[1]{
+    \vspace{1pt}
+    {\small #1}
+}
+
+\begin{document}
+
+% ==================================================
+% 1. HEADER AND CONTACT INFORMATION
+% ==================================================
+
+\begin{center}
+
+{\fontsize{29}{32}\selectfont
+\textbf{N}{\fontsize{21}{24}\selectfont EELA}
+\hspace{-2pt}
+\textbf{G}{\fontsize{21}{24}\selectfont ANESH}
+}\\[5pt]
+
+\small
+
+\faPhone\ \href{tel:+916303185611}{+91-6303185611}
+\quad
+\faEnvelope\ \href{mailto:neelaganeshd@gmail.com}
+{neelaganeshd@gmail.com}
+\quad
+\faLinkedin\ \href{https://linkedin.com/in/neelaganeshd/}
+{linkedin.com/in/neelaganeshd}
+\quad
+\faGithub\ \href{https://github.com/Neelaganes}
+{github.com/Neelaganes}
+
+\end{center}
+
+\vspace{-5pt}
+
+% ==================================================
+% 2. PROFESSIONAL SUMMARY
+% ==================================================
+
+\section{Professional Summary}
+
+\small{
+Third-year Computer Science and Engineering student focused
+on building LLM-powered applications and agentic AI workflows.
+Experienced in Python-based AI development, Retrieval-Augmented
+Generation (RAG), vector search, tool integration and MCP-based
+application development. Familiar with LangChain, LangGraph,
+ChromaDB and LLM orchestration, with hands-on experience
+building document-grounded assistants and human-in-the-loop
+workflows. Strong foundation in Python, backend development,
+DBMS and problem-solving.
+}
+
+% ==================================================
+% 3. TECHNICAL SKILLS
+% ==================================================
+
+\section{Technical Skills}
+
+\small{
+\begin{tabularx}{\textwidth}{@{}l X@{}}
+
+\textbf{Languages:} &
+Python, JavaScript (ES6+) \\[1pt]
+
+\textbf{AI / LLM:} &
+LLMs, Prompt Engineering, Context Engineering,
+LLM Application Development \\[1pt]
+
+\textbf{Agent Frameworks:} &
+LangChain, LangGraph, Model Context Protocol (MCP),
+FastMCP, Tool Calling \\[1pt]
+
+\textbf{RAG:} &
+ChromaDB, Embeddings, Vector Search,
+Document Ingestion, Context Retrieval \\[1pt]
+
+\textbf{Backend:} &
+FastAPI, RESTful APIs, Pydantic \\[1pt]
+
+\textbf{Databases:} &
+PostgreSQL, MongoDB, SQL \\[1pt]
+
+\textbf{Deployment / Tools:} &
+Docker, Streamlit, Git, GitHub, Postman
+
+\end{tabularx}
+}
+
+% ==================================================
+% 4. EXPERIENCE
+% ==================================================
+
+\section{Experience}
+
+\resumeSubheading
+{Hippo Cloud Technologies Pvt. Ltd.}
+{May 2024 -- Nov 2024}
+{Web Development Intern}
+{Visakhapatnam}
+
+\begin{itemize}
+
+\resumeItem{Developed responsive web interfaces using
+HTML, CSS, JavaScript and React.js, focusing on
+reusable components and application usability.}
+
+\resumeItem{Developed and integrated RESTful APIs using
+Node.js and Express.js to support frontend-backend
+communication and application functionality.}
+
+\resumeItem{Worked on database operations, CRUD functionality,
+API integration, debugging and application testing
+to improve reliability and performance.}
+
+\end{itemize}
+
+% ==================================================
+% 5. RELEVANT AI PROJECTS
+% ==================================================
+
+\section{Relevant AI Projects}
+
+% ---------- PROJECT 1 ----------
+
+\projectHeading
+{Trip Splitter MCP}
+{Python Backend / MCP Server}
+{Python, FastMCP, PostgreSQL, Model Context Protocol}
+
+\begin{itemize}
+
+\resumeItem{Developed an MCP-based trip expense management
+server designed to expose expense-processing
+functionality as tools for AI clients.}
+
+\resumeItem{Designed tool workflows for recording trip
+expenses, retrieving expense information and
+calculating settlements between participants.}
+
+\resumeItem{Integrated PostgreSQL for structured expense
+data management and persistence, connecting
+application operations through MCP tools.}
+
+\end{itemize}
+
+\projectLinks{
+\textbf{GitHub:}
+\href{https://github.com/Neelaganes/Trip_Splitter_MCP}
+{github.com/Neelaganes/Trip\_Splitter\_MCP}
+}
+
+\vspace{2pt}
+
+% ---------- PROJECT 2 ----------
+
+\projectHeading
+{Novatech Internal Assistant -- RAG Chatbot}
+{AI Application}
+{Python, ChromaDB, Groq, GPT-OSS-120B, Streamlit, Docker}
+
+\begin{itemize}
+
+\resumeItem{Built a document-grounded AI assistant using
+Retrieval-Augmented Generation (RAG) to answer
+questions from an internal text-based knowledge base.}
+
+\resumeItem{Implemented document ingestion and paragraph-based
+chunk preparation, indexing document content in
+ChromaDB for semantic similarity retrieval.}
+
+\resumeItem{Integrated Groq's OpenAI-compatible API with
+GPT-OSS-120B to generate context-aware responses
+using the top three retrieved document chunks.}
+
+\resumeItem{Added source-file visibility and retrieved-context
+inspection in Streamlit, with Docker support
+for containerized application execution.}
+
+\end{itemize}
+
+\projectLinks{
+\textbf{GitHub:}
+\href{https://github.com/Neelaganes/RAG_CHATBOT_DEPLOY}
+{github.com/Neelaganes/RAG\_CHATBOT\_DEPLOY}
+}
+
+% ==================================================
+% 6. AGENTIC AI TECHNICAL WORK
+% ==================================================
+
+\section{Agentic AI Technical Work}
+
+\begin{itemize}
+
+\resumeItem{\textbf{Human-in-the-Loop Agent Workflow:}
+Built a LangGraph-based agent workflow integrating
+weather retrieval and email tools, with approval,
+edit, reject and response actions using interrupts
+and stateful execution.}
+
+\resumeItem{\textbf{Tool-Calling Automation:}
+Implemented a multi-step workflow in which tool
+execution and subsequent actions are determined
+using retrieved results and human feedback.}
+
+\end{itemize}
+
+% ==================================================
+% 7. EDUCATION
+% ==================================================
+
+\section{Education}
+
+\begin{tabularx}{\textwidth}{@{}X r@{}}
+
+\textbf{Vignan's Institute of Information Technology}
+&
+\textbf{Visakhapatnam, India}
+\\[1pt]
+
+\textit{\small Bachelor of Technology in
+Computer Science and Engineering}
+&
+\textit{\small 2025 -- 2028}
+
+\end{tabularx}
+
+\begin{itemize}
+\resumeItem{\textbf{CGPA: 9.0/10}}
+\end{itemize}
+
+% ==================================================
+% 8. LEADERSHIP AND ACHIEVEMENTS
+% ==================================================
+
+\section{Leadership \& Achievements}
+
+\begin{itemize}
+
+\resumeItem{\textbf{Web Development Lead, GDG on Campus VIIT:}
+Leading web development initiatives and contributing
+to technical community activities and events.}
+
+\resumeItem{\textbf{Technical Lead, Student Spot (2025):}
+Contributed to technical coordination and
+development initiatives.}
+
+\end{itemize}
+
+\end{document}
