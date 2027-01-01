@@ -1,0 +1,313 @@
+
+\documentclass[a4paper,10pt]{article}
+
+% ---------- PACKAGES ----------
+\usepackage[
+    top=0.42in,
+    bottom=0.42in,
+    left=0.48in,
+    right=0.48in
+]{geometry}
+
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{tabularx}
+\usepackage{xcolor}
+\usepackage{fontawesome5}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+
+% ---------- PAGE SETTINGS ----------
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\tabcolsep}{0pt}
+\setlength{\emergencystretch}{2em}
+\urlstyle{same}
+
+% ---------- SECTION FORMATTING ----------
+\titleformat{\section}
+{\large\bfseries}
+{}{0em}{}[\titlerule]
+
+\titlespacing*{\section}{0pt}{6pt}{3pt}
+
+% ---------- LIST FORMATTING ----------
+\setlist[itemize]{
+    leftmargin=15pt,
+    itemsep=0pt,
+    topsep=1pt,
+    parsep=0pt,
+    partopsep=0pt
+}
+
+% ---------- CUSTOM COMMANDS ----------
+\newcommand{\resumeItem}[1]{
+    \item {\small #1}
+}
+
+\newcommand{\resumeSubheading}[4]{
+    \begin{tabularx}{\textwidth}{@{}X r@{}}
+        \textbf{#1} & \textbf{#2} \\
+        \textit{\small #3} & \textit{\small #4}
+    \end{tabularx}
+}
+
+\newcommand{\projectHeading}[3]{
+    \begin{tabularx}{\textwidth}{@{}X r@{}}
+        \textbf{#1} & \textit{#2}
+    \end{tabularx}
+    \textit{\small #3}
+}
+
+\newcommand{\projectLinks}[1]{
+    \vspace{1pt}
+    {\small #1}
+}
+
+\begin{document}
+
+% ==================================================
+% 1. HEADER AND CONTACT INFORMATION
+% ==================================================
+
+\begin{center}
+
+{\fontsize{29}{32}\selectfont
+\textbf{N}{\fontsize{21}{24}\selectfont EELA}
+\hspace{-2pt}
+\textbf{G}{\fontsize{21}{24}\selectfont ANESH}
+}\\[5pt]
+
+\small
+
+\faPhone\ \href{tel:+916303185611}{+91-6303185611}
+\quad
+\faEnvelope\ \href{mailto:neelaganeshd@gmail.com}
+{neelaganeshd@gmail.com}
+\quad
+\faLinkedin\ \href{https://linkedin.com/in/neelaganeshd/}
+{linkedin.com/in/neelaganeshd}
+\quad
+\faGithub\ \href{https://github.com/Neelaganes}
+{github.com/Neelaganes}
+
+\end{center}
+
+\vspace{-5pt}
+
+% ==================================================
+% 2. PROFESSIONAL SUMMARY
+% ==================================================
+
+\section{Professional Summary}
+
+\small{
+Third-year Computer Science and Engineering student with
+hands-on experience in backend and full-stack development.
+Skilled in building RESTful APIs, database-driven applications,
+authentication and authorization using Python, FastAPI,
+Node.js, Express.js, PostgreSQL and MongoDB. Familiar with
+JWT, password hashing, database relationships and API
+validation. Strong foundation in DSA, OOP and DBMS,
+with an interest in building secure, scalable and reliable
+software systems.
+}
+
+% ==================================================
+% 3. TECHNICAL SKILLS
+% ==================================================
+
+\section{Technical Skills}
+
+\small{
+\begin{tabularx}{\textwidth}{@{}l X@{}}
+
+\textbf{Languages:} &
+Python, JavaScript (ES6+) \\[1pt]
+
+\textbf{Backend:} &
+FastAPI, Node.js, Express.js, RESTful APIs, Pydantic \\[1pt]
+
+\textbf{Databases:} &
+PostgreSQL, MongoDB, SQL, SQLAlchemy \\[1pt]
+
+\textbf{Security:} &
+JWT Authentication, Argon2 Password Hashing,
+Authorization, Role-Based Access Control (RBAC) \\[1pt]
+
+\textbf{Frontend:} &
+React.js, Next.js, TypeScript, HTML5, CSS3,
+Tailwind CSS \\[1pt]
+
+\textbf{Core CS:} &
+Data Structures and Algorithms, OOP, DBMS,
+Operating Systems, Computer Networks \\[1pt]
+
+\textbf{Tools:} &
+Git, GitHub, Docker, Postman, Cloudinary,
+VS Code, Streamlit \\[1pt]
+
+\textbf{AI Technologies:} &
+LLMs, Prompt Engineering, Context Engineering, RAG
+
+\end{tabularx}
+}
+
+% ==================================================
+% 4. EXPERIENCE / INTERNSHIP
+% ==================================================
+
+\section{Experience}
+
+\resumeSubheading
+{Hippo Cloud Technologies Pvt. Ltd.}
+{May 2024 -- Nov 2024}
+{Web Development Intern}
+{Visakhapatnam}
+
+\begin{itemize}
+
+\resumeItem{Developed responsive web interfaces using
+HTML, CSS, JavaScript and React.js, focusing on
+user experience and reusable components.}
+
+\resumeItem{Developed and integrated RESTful APIs using
+Node.js and Express.js to support frontend-backend
+communication and application functionality.}
+
+\resumeItem{Implemented database operations including
+data storage, retrieval and CRUD functionality
+for application features.}
+
+\resumeItem{Debugged application issues, tested API
+integrations and collaborated on improving
+application functionality and performance.}
+
+\end{itemize}
+
+% ==================================================
+% 5. RELEVANT PROJECTS
+% ==================================================
+
+\section{Relevant Projects}
+
+% ---------- PROJECT 1 ----------
+
+\projectHeading
+{Task-Manager}
+{Python Backend Application}
+{FastAPI, PostgreSQL, SQLAlchemy, Pydantic, JWT}
+
+\begin{itemize}
+
+\resumeItem{Developed a backend task management application
+using FastAPI and PostgreSQL, implementing RESTful
+APIs for user and task management.}
+
+\resumeItem{Implemented user registration and authentication
+with Argon2 password hashing and JWT-based
+authentication and authorization.}
+
+\resumeItem{Designed relational database models using
+SQLAlchemy and implemented user-specific task
+ownership to enforce data isolation.}
+
+\resumeItem{Implemented CRUD operations, pagination,
+request validation and dependency injection
+to improve API organization and maintainability.}
+
+\end{itemize}
+
+\projectLinks{
+\textbf{GitHub:}
+\href{https://github.com/Neelaganes/Task-Manager}
+{github.com/Neelaganes/Task-Manager}
+}
+
+\vspace{2pt}
+
+% ---------- PROJECT 2 ----------
+
+
+\projectHeading
+{Forever Store}
+{March 2026}
+{Node.js, Express.js, MongoDB, React.js, JWT, Cloudinary}
+
+\textit{\small Full-stack E-commerce Application}
+
+\begin{itemize}
+
+\resumeItem{Developed a full-stack e-commerce application
+with product, user, shopping cart and order
+management functionality.}
+
+\resumeItem{Designed and integrated RESTful APIs using
+Node.js and Express.js, implementing JWT-based
+authentication and protected routes.}
+
+\resumeItem{Implemented admin authorization and backend
+functionality for product management, cart
+operations and cash-on-delivery order processing.}
+
+\resumeItem{Integrated MongoDB for data persistence and
+Cloudinary for product image uploads and
+cloud-based image management.}
+
+\end{itemize}
+
+\projectLinks{
+\textbf{GitHub:}
+\href{https://github.com/Neelaganes/Forever-Store}
+{github.com/Neelaganes/Forever-Store}
+\quad
+\textbf{Live:}
+\href{https://forever-ecommerce-swart.vercel.app/}
+{forever-ecommerce-swart.vercel.app}
+}
+
+% ==================================================
+% 6. EDUCATION
+% ==================================================
+
+\section{Education}
+
+\begin{tabularx}{\textwidth}{@{}X r@{}}
+
+\textbf{Vignan's Institute of Information Technology}
+&
+\textbf{Visakhapatnam, India}
+\\[1pt]
+
+\textit{\small Bachelor of Technology in
+Computer Science and Engineering}
+&
+\textit{\small 2025 -- 2028}
+
+\end{tabularx}
+
+\begin{itemize}
+\resumeItem{\textbf{CGPA: 9.0/10}}
+\end{itemize}
+
+% ==================================================
+% 7. LEADERSHIP AND ACHIEVEMENTS
+% ==================================================
+
+\section{Leadership \& Achievements}
+
+\begin{itemize}
+
+\resumeItem{\textbf{Web Development Lead, GDG on Campus VIIT:}
+Leading web development initiatives and contributing
+to technical community activities and events.}
+
+\resumeItem{\textbf{Technical Lead, Student Spot (2025):}
+Contributed to technical coordination and
+development initiatives.}
+
+\end{itemize}
+
+\end{document}
